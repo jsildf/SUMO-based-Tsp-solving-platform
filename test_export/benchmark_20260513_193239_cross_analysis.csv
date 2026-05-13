@@ -1,0 +1,94 @@
+Cross-Node Algorithm Performance Analysis Report
+================================================================================
+Generated: 2026-05-13 19:32:39
+
+[Algorithm Recommendations]
+------------------------------------------------------------
+
+LARGE_NODES (Nodes: 40+)
+  Recommended: aco
+  Reason: Won 1 out of 1 large-scale tests
+
+MEDIUM_NODES (Nodes: 25-40)
+  Recommended: aco
+  Reason: Won 1 out of 2 medium-scale tests
+
+SMALL_NODES (Nodes: 10-25)
+  Recommended: nn
+  Reason: Won 1 out of 1 small-scale tests
+
+
+[Algorithm Performance Details]
+------------------------------------------------------------
+
+Algorithm: ACO
+  Average Rank: 2.25
+  Average Stability: 0.9927
+  Distance Trend: increasing
+  Time Trend: increasing
+
+  Node Count | Avg Distance | Avg Time | Stability | Rank
+  --------------------------------------------------
+      20 |  2792.30 |   1.3267 | 0.9987 | 3
+      30 |  3058.25 |   2.1806 | 0.9769 | 1
+      40 |  3682.52 |   3.5939 | 0.9991 | 4
+      50 |  4006.40 |   5.5134 | 0.9961 | 1
+
+Algorithm: GA
+  Average Rank: 3.5
+  Average Stability: 0.9917
+  Distance Trend: increasing
+  Time Trend: increasing
+
+  Node Count | Avg Distance | Avg Time | Stability | Rank
+  --------------------------------------------------
+      20 |  2863.15 |   0.1853 | 0.9669 | 4
+      30 |  3183.00 |   0.3458 | 1.0000 | 4
+      40 |  3656.63 |   0.4560 | 1.0000 | 2
+      50 |  4412.80 |   0.8235 | 1.0000 | 4
+
+Algorithm: NN
+  Average Rank: 1.5
+  Average Stability: 1.0
+  Distance Trend: increasing
+  Time Trend: increasing
+
+  Node Count | Avg Distance | Avg Time | Stability | Rank
+  --------------------------------------------------
+      20 |  2763.10 |   0.0083 | 1.0000 | 1
+      30 |  3092.84 |   0.0519 | 1.0000 | 2
+      40 |  3590.92 |   0.1756 | 1.0000 | 1
+      50 |  4016.72 |   0.3098 | 1.0000 | 2
+
+Algorithm: SA
+  Average Rank: 2.75
+  Average Stability: 1.0
+  Distance Trend: increasing
+  Time Trend: increasing
+
+  Node Count | Avg Distance | Avg Time | Stability | Rank
+  --------------------------------------------------
+      20 |  2788.53 |   0.0477 | 1.0000 | 2
+      30 |  3107.79 |   0.0812 | 1.0000 | 3
+      40 |  3656.86 |   0.1986 | 1.0000 | 3
+      50 |  4178.86 |   0.3056 | 1.0000 | 3
+
+
+[Best Algorithm by Node Count]
+------------------------------------------------------------
+
+Nodes: 20
+  Best Algorithm: nn
+  Ranking: nn > sa > aco > ga
+
+Nodes: 30
+  Best Algorithm: aco
+  Ranking: aco > nn > sa > ga
+
+Nodes: 40
+  Best Algorithm: nn
+  Ranking: nn > ga > sa > aco
+
+Nodes: 50
+  Best Algorithm: aco
+  Ranking: aco > nn > sa > ga

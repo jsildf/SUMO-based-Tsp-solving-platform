@@ -1,0 +1,1801 @@
+{
+  "multi_node_benchmark": {
+    "cross_analysis": {
+      "by_algorithm": {
+        "aco": {
+          "avg_rank": 2.25,
+          "avg_stability": 0.9927,
+          "details": {
+            "mean_distances": [
+              2792.3,
+              3058.25,
+              3682.52,
+              4006.4
+            ],
+            "mean_times": [
+              1.3267,
+              2.1806,
+              3.5939,
+              5.5134
+            ],
+            "node_counts": [
+              20,
+              30,
+              40,
+              50
+            ],
+            "ranks": [
+              3,
+              1,
+              4,
+              1
+            ],
+            "stability_scores": [
+              0.9987,
+              0.9769,
+              0.9991,
+              0.9961
+            ]
+          },
+          "performance_trend": "increasing",
+          "time_trend": "increasing"
+        },
+        "ga": {
+          "avg_rank": 3.5,
+          "avg_stability": 0.9917,
+          "details": {
+            "mean_distances": [
+              2863.15,
+              3183.0,
+              3656.63,
+              4412.8
+            ],
+            "mean_times": [
+              0.1853,
+              0.3458,
+              0.456,
+              0.8235
+            ],
+            "node_counts": [
+              20,
+              30,
+              40,
+              50
+            ],
+            "ranks": [
+              4,
+              4,
+              2,
+              4
+            ],
+            "stability_scores": [
+              0.9669,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "performance_trend": "increasing",
+          "time_trend": "increasing"
+        },
+        "nn": {
+          "avg_rank": 1.5,
+          "avg_stability": 1.0,
+          "details": {
+            "mean_distances": [
+              2763.1,
+              3092.84,
+              3590.92,
+              4016.72
+            ],
+            "mean_times": [
+              0.0083,
+              0.0519,
+              0.1756,
+              0.3098
+            ],
+            "node_counts": [
+              20,
+              30,
+              40,
+              50
+            ],
+            "ranks": [
+              1,
+              2,
+              1,
+              2
+            ],
+            "stability_scores": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "performance_trend": "increasing",
+          "time_trend": "increasing"
+        },
+        "sa": {
+          "avg_rank": 2.75,
+          "avg_stability": 1.0,
+          "details": {
+            "mean_distances": [
+              2788.53,
+              3107.79,
+              3656.86,
+              4178.86
+            ],
+            "mean_times": [
+              0.0477,
+              0.0812,
+              0.1986,
+              0.3056
+            ],
+            "node_counts": [
+              20,
+              30,
+              40,
+              50
+            ],
+            "ranks": [
+              2,
+              3,
+              3,
+              3
+            ],
+            "stability_scores": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "performance_trend": "increasing",
+          "time_trend": "increasing"
+        }
+      },
+      "by_node_count": {
+        "20": {
+          "best_algorithm": "nn",
+          "comparison": {
+            "aco": {
+              "algorithm": "aco",
+              "best_run": {
+                "distance": 2788.53,
+                "index": 1,
+                "time": 1.4514
+              },
+              "gap_to_best": 1.06,
+              "max_distance": 2796.06,
+              "mean_distance": 2792.3,
+              "mean_time": 1.3267,
+              "min_distance": 2788.53,
+              "optimality_gap": 0.0,
+              "rank": 3,
+              "sample_count": 2,
+              "stability_score": 0.9987,
+              "std_distance": 3.76,
+              "std_time": 0.1247
+            },
+            "ga": {
+              "algorithm": "ga",
+              "best_run": {
+                "distance": 2768.38,
+                "index": 0,
+                "time": 0.1993
+              },
+              "gap_to_best": 3.62,
+              "max_distance": 2957.91,
+              "mean_distance": 2863.15,
+              "mean_time": 0.1853,
+              "min_distance": 2768.38,
+              "optimality_gap": 0.0,
+              "rank": 4,
+              "sample_count": 2,
+              "stability_score": 0.9669,
+              "std_distance": 94.77,
+              "std_time": 0.014
+            },
+            "nn": {
+              "algorithm": "nn",
+              "best_run": {
+                "distance": 2763.1,
+                "index": 0,
+                "time": 0.0067
+              },
+              "is_best": true,
+              "max_distance": 2763.1,
+              "mean_distance": 2763.1,
+              "mean_time": 0.0083,
+              "min_distance": 2763.1,
+              "optimality_gap": 0.0,
+              "rank": 1,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0016
+            },
+            "sa": {
+              "algorithm": "sa",
+              "best_run": {
+                "distance": 2788.53,
+                "index": 0,
+                "time": 0.0663
+              },
+              "gap_to_best": 0.92,
+              "max_distance": 2788.53,
+              "mean_distance": 2788.53,
+              "mean_time": 0.0477,
+              "min_distance": 2788.53,
+              "optimality_gap": 0.0,
+              "rank": 2,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0185
+            }
+          },
+          "ranking": [
+            "nn",
+            "sa",
+            "aco",
+            "ga"
+          ]
+        },
+        "30": {
+          "best_algorithm": "aco",
+          "comparison": {
+            "aco": {
+              "algorithm": "aco",
+              "best_run": {
+                "distance": 2987.48,
+                "index": 1,
+                "time": 2.2096
+              },
+              "is_best": true,
+              "max_distance": 3129.02,
+              "mean_distance": 3058.25,
+              "mean_time": 2.1806,
+              "min_distance": 2987.48,
+              "optimality_gap": 0.0,
+              "rank": 1,
+              "sample_count": 2,
+              "stability_score": 0.9769,
+              "std_distance": 70.77,
+              "std_time": 0.029
+            },
+            "ga": {
+              "algorithm": "ga",
+              "best_run": {
+                "distance": 3183.0,
+                "index": 0,
+                "time": 0.3524
+              },
+              "gap_to_best": 4.08,
+              "max_distance": 3183.0,
+              "mean_distance": 3183.0,
+              "mean_time": 0.3458,
+              "min_distance": 3183.0,
+              "optimality_gap": 0.0,
+              "rank": 4,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0066
+            },
+            "nn": {
+              "algorithm": "nn",
+              "best_run": {
+                "distance": 3092.84,
+                "index": 0,
+                "time": 0.055
+              },
+              "gap_to_best": 1.13,
+              "max_distance": 3092.84,
+              "mean_distance": 3092.84,
+              "mean_time": 0.0519,
+              "min_distance": 3092.84,
+              "optimality_gap": 0.0,
+              "rank": 2,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0031
+            },
+            "sa": {
+              "algorithm": "sa",
+              "best_run": {
+                "distance": 3107.79,
+                "index": 0,
+                "time": 0.0901
+              },
+              "gap_to_best": 1.62,
+              "max_distance": 3107.79,
+              "mean_distance": 3107.79,
+              "mean_time": 0.0812,
+              "min_distance": 3107.79,
+              "optimality_gap": 0.0,
+              "rank": 3,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0089
+            }
+          },
+          "ranking": [
+            "aco",
+            "nn",
+            "sa",
+            "ga"
+          ]
+        },
+        "40": {
+          "best_algorithm": "nn",
+          "comparison": {
+            "aco": {
+              "algorithm": "aco",
+              "best_run": {
+                "distance": 3679.18,
+                "index": 0,
+                "time": 3.6284
+              },
+              "gap_to_best": 2.55,
+              "max_distance": 3685.86,
+              "mean_distance": 3682.52,
+              "mean_time": 3.5939,
+              "min_distance": 3679.18,
+              "optimality_gap": 0.0,
+              "rank": 4,
+              "sample_count": 2,
+              "stability_score": 0.9991,
+              "std_distance": 3.34,
+              "std_time": 0.0346
+            },
+            "ga": {
+              "algorithm": "ga",
+              "best_run": {
+                "distance": 3656.63,
+                "index": 0,
+                "time": 0.4412
+              },
+              "gap_to_best": 1.83,
+              "max_distance": 3656.63,
+              "mean_distance": 3656.63,
+              "mean_time": 0.456,
+              "min_distance": 3656.63,
+              "optimality_gap": 0.0,
+              "rank": 2,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0148
+            },
+            "nn": {
+              "algorithm": "nn",
+              "best_run": {
+                "distance": 3590.92,
+                "index": 0,
+                "time": 0.1501
+              },
+              "is_best": true,
+              "max_distance": 3590.92,
+              "mean_distance": 3590.92,
+              "mean_time": 0.1756,
+              "min_distance": 3590.92,
+              "optimality_gap": 0.0,
+              "rank": 1,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0255
+            },
+            "sa": {
+              "algorithm": "sa",
+              "best_run": {
+                "distance": 3656.86,
+                "index": 0,
+                "time": 0.2018
+              },
+              "gap_to_best": 1.84,
+              "max_distance": 3656.86,
+              "mean_distance": 3656.86,
+              "mean_time": 0.1986,
+              "min_distance": 3656.86,
+              "optimality_gap": 0.0,
+              "rank": 3,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0032
+            }
+          },
+          "ranking": [
+            "nn",
+            "ga",
+            "sa",
+            "aco"
+          ]
+        },
+        "50": {
+          "best_algorithm": "aco",
+          "comparison": {
+            "aco": {
+              "algorithm": "aco",
+              "best_run": {
+                "distance": 3990.58,
+                "index": 1,
+                "time": 5.5604
+              },
+              "is_best": true,
+              "max_distance": 4022.22,
+              "mean_distance": 4006.4,
+              "mean_time": 5.5134,
+              "min_distance": 3990.58,
+              "optimality_gap": 0.0,
+              "rank": 1,
+              "sample_count": 2,
+              "stability_score": 0.9961,
+              "std_distance": 15.82,
+              "std_time": 0.0469
+            },
+            "ga": {
+              "algorithm": "ga",
+              "best_run": {
+                "distance": 4412.8,
+                "index": 0,
+                "time": 0.8448
+              },
+              "gap_to_best": 10.14,
+              "max_distance": 4412.8,
+              "mean_distance": 4412.8,
+              "mean_time": 0.8235,
+              "min_distance": 4412.8,
+              "optimality_gap": 0.0,
+              "rank": 4,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0213
+            },
+            "nn": {
+              "algorithm": "nn",
+              "best_run": {
+                "distance": 4016.72,
+                "index": 0,
+                "time": 0.224
+              },
+              "gap_to_best": 0.26,
+              "max_distance": 4016.72,
+              "mean_distance": 4016.72,
+              "mean_time": 0.3098,
+              "min_distance": 4016.72,
+              "optimality_gap": 0.0,
+              "rank": 2,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0857
+            },
+            "sa": {
+              "algorithm": "sa",
+              "best_run": {
+                "distance": 4178.86,
+                "index": 0,
+                "time": 0.2666
+              },
+              "gap_to_best": 4.3,
+              "max_distance": 4178.86,
+              "mean_distance": 4178.86,
+              "mean_time": 0.3056,
+              "min_distance": 4178.86,
+              "optimality_gap": 0.0,
+              "rank": 3,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0391
+            }
+          },
+          "ranking": [
+            "aco",
+            "nn",
+            "sa",
+            "ga"
+          ]
+        }
+      },
+      "recommendations": {
+        "large_nodes": {
+          "range": "40+",
+          "reason": "Won 1 out of 1 large-scale tests",
+          "recommended": [
+            "aco"
+          ]
+        },
+        "medium_nodes": {
+          "range": "25-40",
+          "reason": "Won 1 out of 2 medium-scale tests",
+          "recommended": [
+            "aco"
+          ]
+        },
+        "small_nodes": {
+          "range": "10-25",
+          "reason": "Won 1 out of 1 small-scale tests",
+          "recommended": [
+            "nn"
+          ]
+        }
+      }
+    },
+    "node_results": {
+      "20": {
+        "best": {
+          "algorithm": "Nearest Neighbor + 2-opt",
+          "order": [
+            "candidate_357",
+            "candidate_375",
+            "candidate_165",
+            "candidate_243",
+            "candidate_56",
+            "candidate_254",
+            "candidate_52",
+            "candidate_26",
+            "candidate_248",
+            "candidate_132",
+            "candidate_199",
+            "candidate_73",
+            "candidate_245",
+            "candidate_396",
+            "candidate_444",
+            "candidate_425",
+            "candidate_418",
+            "candidate_364",
+            "candidate_205",
+            "candidate_61",
+            "candidate_219",
+            "candidate_357"
+          ],
+          "total_distance": 2763.1034577442
+        },
+        "comparison": {
+          "best_algorithm": "nn",
+          "comparison": {
+            "aco": {
+              "algorithm": "aco",
+              "best_run": {
+                "distance": 2788.53,
+                "index": 1,
+                "time": 1.4514
+              },
+              "gap_to_best": 1.06,
+              "max_distance": 2796.06,
+              "mean_distance": 2792.3,
+              "mean_time": 1.3267,
+              "min_distance": 2788.53,
+              "optimality_gap": 0.0,
+              "rank": 3,
+              "sample_count": 2,
+              "stability_score": 0.9987,
+              "std_distance": 3.76,
+              "std_time": 0.1247
+            },
+            "ga": {
+              "algorithm": "ga",
+              "best_run": {
+                "distance": 2768.38,
+                "index": 0,
+                "time": 0.1993
+              },
+              "gap_to_best": 3.62,
+              "max_distance": 2957.91,
+              "mean_distance": 2863.15,
+              "mean_time": 0.1853,
+              "min_distance": 2768.38,
+              "optimality_gap": 0.0,
+              "rank": 4,
+              "sample_count": 2,
+              "stability_score": 0.9669,
+              "std_distance": 94.77,
+              "std_time": 0.014
+            },
+            "nn": {
+              "algorithm": "nn",
+              "best_run": {
+                "distance": 2763.1,
+                "index": 0,
+                "time": 0.0067
+              },
+              "is_best": true,
+              "max_distance": 2763.1,
+              "mean_distance": 2763.1,
+              "mean_time": 0.0083,
+              "min_distance": 2763.1,
+              "optimality_gap": 0.0,
+              "rank": 1,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0016
+            },
+            "sa": {
+              "algorithm": "sa",
+              "best_run": {
+                "distance": 2788.53,
+                "index": 0,
+                "time": 0.0663
+              },
+              "gap_to_best": 0.92,
+              "max_distance": 2788.53,
+              "mean_distance": 2788.53,
+              "mean_time": 0.0477,
+              "min_distance": 2788.53,
+              "optimality_gap": 0.0,
+              "rank": 2,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0185
+            }
+          },
+          "ranked_algorithms": [
+            "nn",
+            "sa",
+            "aco",
+            "ga"
+          ]
+        },
+        "num_runs": 2,
+        "routes": [
+          {
+            "algorithm": "Nearest Neighbor + 2-opt",
+            "order": [
+              "candidate_357",
+              "candidate_375",
+              "candidate_165",
+              "candidate_243",
+              "candidate_56",
+              "candidate_254",
+              "candidate_52",
+              "candidate_26",
+              "candidate_248",
+              "candidate_132",
+              "candidate_199",
+              "candidate_73",
+              "candidate_245",
+              "candidate_396",
+              "candidate_444",
+              "candidate_425",
+              "candidate_418",
+              "candidate_364",
+              "candidate_205",
+              "candidate_61",
+              "candidate_219",
+              "candidate_357"
+            ],
+            "total_distance": 2763.1034577442
+          },
+          {
+            "algorithm": "Genetic Algorithm + 2-opt",
+            "order": [
+              "candidate_357",
+              "candidate_52",
+              "candidate_26",
+              "candidate_254",
+              "candidate_56",
+              "candidate_243",
+              "candidate_165",
+              "candidate_375",
+              "candidate_219",
+              "candidate_61",
+              "candidate_205",
+              "candidate_364",
+              "candidate_418",
+              "candidate_425",
+              "candidate_245",
+              "candidate_73",
+              "candidate_199",
+              "candidate_132",
+              "candidate_396",
+              "candidate_444",
+              "candidate_248",
+              "candidate_357"
+            ],
+            "total_distance": 2768.3791028163996
+          },
+          {
+            "algorithm": "Simulated Annealing + 2-opt",
+            "order": [
+              "candidate_357",
+              "candidate_375",
+              "candidate_165",
+              "candidate_243",
+              "candidate_219",
+              "candidate_61",
+              "candidate_205",
+              "candidate_364",
+              "candidate_418",
+              "candidate_425",
+              "candidate_245",
+              "candidate_73",
+              "candidate_199",
+              "candidate_132",
+              "candidate_396",
+              "candidate_444",
+              "candidate_248",
+              "candidate_26",
+              "candidate_52",
+              "candidate_254",
+              "candidate_56",
+              "candidate_357"
+            ],
+            "total_distance": 2788.5307004569004
+          },
+          {
+            "algorithm": "Ant Colony Optimization + 2-opt",
+            "order": [
+              "candidate_357",
+              "candidate_248",
+              "candidate_26",
+              "candidate_52",
+              "candidate_254",
+              "candidate_56",
+              "candidate_165",
+              "candidate_243",
+              "candidate_219",
+              "candidate_61",
+              "candidate_205",
+              "candidate_364",
+              "candidate_418",
+              "candidate_425",
+              "candidate_444",
+              "candidate_396",
+              "candidate_132",
+              "candidate_199",
+              "candidate_73",
+              "candidate_245",
+              "candidate_375",
+              "candidate_357"
+            ],
+            "total_distance": 2796.0597666137
+          }
+        ],
+        "success": true,
+        "test_case": {
+          "num_nodes": 21,
+          "seed": 702310
+        }
+      },
+      "30": {
+        "best": {
+          "algorithm": "Nearest Neighbor + 2-opt",
+          "order": [
+            "candidate_357",
+            "candidate_17",
+            "candidate_201",
+            "candidate_69",
+            "candidate_84",
+            "candidate_304",
+            "candidate_85",
+            "candidate_415",
+            "candidate_370",
+            "candidate_443",
+            "candidate_181",
+            "candidate_287",
+            "candidate_27",
+            "candidate_33",
+            "candidate_248",
+            "candidate_157",
+            "candidate_189",
+            "candidate_138",
+            "candidate_1",
+            "candidate_252",
+            "candidate_153",
+            "candidate_271",
+            "candidate_164",
+            "candidate_270",
+            "candidate_140",
+            "candidate_64",
+            "candidate_24",
+            "candidate_220",
+            "candidate_208",
+            "candidate_124",
+            "candidate_295",
+            "candidate_357"
+          ],
+          "total_distance": 3092.8436541116
+        },
+        "comparison": {
+          "best_algorithm": "aco",
+          "comparison": {
+            "aco": {
+              "algorithm": "aco",
+              "best_run": {
+                "distance": 2987.48,
+                "index": 1,
+                "time": 2.2096
+              },
+              "is_best": true,
+              "max_distance": 3129.02,
+              "mean_distance": 3058.25,
+              "mean_time": 2.1806,
+              "min_distance": 2987.48,
+              "optimality_gap": 0.0,
+              "rank": 1,
+              "sample_count": 2,
+              "stability_score": 0.9769,
+              "std_distance": 70.77,
+              "std_time": 0.029
+            },
+            "ga": {
+              "algorithm": "ga",
+              "best_run": {
+                "distance": 3183.0,
+                "index": 0,
+                "time": 0.3524
+              },
+              "gap_to_best": 4.08,
+              "max_distance": 3183.0,
+              "mean_distance": 3183.0,
+              "mean_time": 0.3458,
+              "min_distance": 3183.0,
+              "optimality_gap": 0.0,
+              "rank": 4,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0066
+            },
+            "nn": {
+              "algorithm": "nn",
+              "best_run": {
+                "distance": 3092.84,
+                "index": 0,
+                "time": 0.055
+              },
+              "gap_to_best": 1.13,
+              "max_distance": 3092.84,
+              "mean_distance": 3092.84,
+              "mean_time": 0.0519,
+              "min_distance": 3092.84,
+              "optimality_gap": 0.0,
+              "rank": 2,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0031
+            },
+            "sa": {
+              "algorithm": "sa",
+              "best_run": {
+                "distance": 3107.79,
+                "index": 0,
+                "time": 0.0901
+              },
+              "gap_to_best": 1.62,
+              "max_distance": 3107.79,
+              "mean_distance": 3107.79,
+              "mean_time": 0.0812,
+              "min_distance": 3107.79,
+              "optimality_gap": 0.0,
+              "rank": 3,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0089
+            }
+          },
+          "ranked_algorithms": [
+            "aco",
+            "nn",
+            "sa",
+            "ga"
+          ]
+        },
+        "num_runs": 2,
+        "routes": [
+          {
+            "algorithm": "Nearest Neighbor + 2-opt",
+            "order": [
+              "candidate_357",
+              "candidate_17",
+              "candidate_201",
+              "candidate_69",
+              "candidate_84",
+              "candidate_304",
+              "candidate_85",
+              "candidate_415",
+              "candidate_370",
+              "candidate_443",
+              "candidate_181",
+              "candidate_287",
+              "candidate_27",
+              "candidate_33",
+              "candidate_248",
+              "candidate_157",
+              "candidate_189",
+              "candidate_138",
+              "candidate_1",
+              "candidate_252",
+              "candidate_153",
+              "candidate_271",
+              "candidate_164",
+              "candidate_270",
+              "candidate_140",
+              "candidate_64",
+              "candidate_24",
+              "candidate_220",
+              "candidate_208",
+              "candidate_124",
+              "candidate_295",
+              "candidate_357"
+            ],
+            "total_distance": 3092.8436541116
+          },
+          {
+            "algorithm": "Genetic Algorithm + 2-opt",
+            "order": [
+              "candidate_357",
+              "candidate_17",
+              "candidate_201",
+              "candidate_69",
+              "candidate_84",
+              "candidate_304",
+              "candidate_85",
+              "candidate_415",
+              "candidate_370",
+              "candidate_443",
+              "candidate_181",
+              "candidate_287",
+              "candidate_27",
+              "candidate_33",
+              "candidate_248",
+              "candidate_157",
+              "candidate_189",
+              "candidate_138",
+              "candidate_1",
+              "candidate_252",
+              "candidate_153",
+              "candidate_271",
+              "candidate_164",
+              "candidate_270",
+              "candidate_140",
+              "candidate_64",
+              "candidate_24",
+              "candidate_220",
+              "candidate_295",
+              "candidate_124",
+              "candidate_208",
+              "candidate_357"
+            ],
+            "total_distance": 3182.9954748080995
+          },
+          {
+            "algorithm": "Simulated Annealing + 2-opt",
+            "order": [
+              "candidate_357",
+              "candidate_17",
+              "candidate_201",
+              "candidate_69",
+              "candidate_84",
+              "candidate_304",
+              "candidate_85",
+              "candidate_415",
+              "candidate_370",
+              "candidate_443",
+              "candidate_181",
+              "candidate_287",
+              "candidate_27",
+              "candidate_33",
+              "candidate_248",
+              "candidate_157",
+              "candidate_189",
+              "candidate_138",
+              "candidate_1",
+              "candidate_252",
+              "candidate_153",
+              "candidate_271",
+              "candidate_164",
+              "candidate_270",
+              "candidate_140",
+              "candidate_64",
+              "candidate_24",
+              "candidate_220",
+              "candidate_208",
+              "candidate_295",
+              "candidate_124",
+              "candidate_357"
+            ],
+            "total_distance": 3107.7906298394996
+          },
+          {
+            "algorithm": "Ant Colony Optimization + 2-opt",
+            "order": [
+              "candidate_357",
+              "candidate_248",
+              "candidate_33",
+              "candidate_27",
+              "candidate_443",
+              "candidate_370",
+              "candidate_415",
+              "candidate_85",
+              "candidate_304",
+              "candidate_84",
+              "candidate_201",
+              "candidate_69",
+              "candidate_287",
+              "candidate_181",
+              "candidate_157",
+              "candidate_189",
+              "candidate_138",
+              "candidate_1",
+              "candidate_252",
+              "candidate_153",
+              "candidate_271",
+              "candidate_164",
+              "candidate_270",
+              "candidate_140",
+              "candidate_64",
+              "candidate_24",
+              "candidate_17",
+              "candidate_220",
+              "candidate_208",
+              "candidate_295",
+              "candidate_124",
+              "candidate_357"
+            ],
+            "total_distance": 3129.0197948707996
+          }
+        ],
+        "success": true,
+        "test_case": {
+          "num_nodes": 31,
+          "seed": 780701
+        }
+      },
+      "40": {
+        "best": {
+          "algorithm": "Nearest Neighbor + 2-opt",
+          "order": [
+            "candidate_357",
+            "candidate_325",
+            "candidate_442",
+            "candidate_350",
+            "candidate_449",
+            "candidate_197",
+            "candidate_372",
+            "candidate_43",
+            "candidate_59",
+            "candidate_25",
+            "candidate_60",
+            "candidate_186",
+            "candidate_160",
+            "candidate_83",
+            "candidate_68",
+            "candidate_395",
+            "candidate_252",
+            "candidate_66",
+            "candidate_347",
+            "candidate_48",
+            "candidate_334",
+            "candidate_264",
+            "candidate_214",
+            "candidate_384",
+            "candidate_115",
+            "candidate_304",
+            "candidate_255",
+            "candidate_84",
+            "candidate_392",
+            "candidate_124",
+            "candidate_323",
+            "candidate_119",
+            "candidate_77",
+            "candidate_451",
+            "candidate_340",
+            "candidate_217",
+            "candidate_375",
+            "candidate_17",
+            "candidate_111",
+            "candidate_450",
+            "candidate_183",
+            "candidate_357"
+          ],
+          "total_distance": 3590.9247733172
+        },
+        "comparison": {
+          "best_algorithm": "nn",
+          "comparison": {
+            "aco": {
+              "algorithm": "aco",
+              "best_run": {
+                "distance": 3679.18,
+                "index": 0,
+                "time": 3.6284
+              },
+              "gap_to_best": 2.55,
+              "max_distance": 3685.86,
+              "mean_distance": 3682.52,
+              "mean_time": 3.5939,
+              "min_distance": 3679.18,
+              "optimality_gap": 0.0,
+              "rank": 4,
+              "sample_count": 2,
+              "stability_score": 0.9991,
+              "std_distance": 3.34,
+              "std_time": 0.0346
+            },
+            "ga": {
+              "algorithm": "ga",
+              "best_run": {
+                "distance": 3656.63,
+                "index": 0,
+                "time": 0.4412
+              },
+              "gap_to_best": 1.83,
+              "max_distance": 3656.63,
+              "mean_distance": 3656.63,
+              "mean_time": 0.456,
+              "min_distance": 3656.63,
+              "optimality_gap": 0.0,
+              "rank": 2,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0148
+            },
+            "nn": {
+              "algorithm": "nn",
+              "best_run": {
+                "distance": 3590.92,
+                "index": 0,
+                "time": 0.1501
+              },
+              "is_best": true,
+              "max_distance": 3590.92,
+              "mean_distance": 3590.92,
+              "mean_time": 0.1756,
+              "min_distance": 3590.92,
+              "optimality_gap": 0.0,
+              "rank": 1,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0255
+            },
+            "sa": {
+              "algorithm": "sa",
+              "best_run": {
+                "distance": 3656.86,
+                "index": 0,
+                "time": 0.2018
+              },
+              "gap_to_best": 1.84,
+              "max_distance": 3656.86,
+              "mean_distance": 3656.86,
+              "mean_time": 0.1986,
+              "min_distance": 3656.86,
+              "optimality_gap": 0.0,
+              "rank": 3,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0032
+            }
+          },
+          "ranked_algorithms": [
+            "nn",
+            "ga",
+            "sa",
+            "aco"
+          ]
+        },
+        "num_runs": 2,
+        "routes": [
+          {
+            "algorithm": "Nearest Neighbor + 2-opt",
+            "order": [
+              "candidate_357",
+              "candidate_325",
+              "candidate_442",
+              "candidate_350",
+              "candidate_449",
+              "candidate_197",
+              "candidate_372",
+              "candidate_43",
+              "candidate_59",
+              "candidate_25",
+              "candidate_60",
+              "candidate_186",
+              "candidate_160",
+              "candidate_83",
+              "candidate_68",
+              "candidate_395",
+              "candidate_252",
+              "candidate_66",
+              "candidate_347",
+              "candidate_48",
+              "candidate_334",
+              "candidate_264",
+              "candidate_214",
+              "candidate_384",
+              "candidate_115",
+              "candidate_304",
+              "candidate_255",
+              "candidate_84",
+              "candidate_392",
+              "candidate_124",
+              "candidate_323",
+              "candidate_119",
+              "candidate_77",
+              "candidate_451",
+              "candidate_340",
+              "candidate_217",
+              "candidate_375",
+              "candidate_17",
+              "candidate_111",
+              "candidate_450",
+              "candidate_183",
+              "candidate_357"
+            ],
+            "total_distance": 3590.9247733172
+          },
+          {
+            "algorithm": "Genetic Algorithm + 2-opt",
+            "order": [
+              "candidate_357",
+              "candidate_325",
+              "candidate_442",
+              "candidate_350",
+              "candidate_449",
+              "candidate_43",
+              "candidate_372",
+              "candidate_186",
+              "candidate_160",
+              "candidate_60",
+              "candidate_25",
+              "candidate_59",
+              "candidate_83",
+              "candidate_68",
+              "candidate_395",
+              "candidate_252",
+              "candidate_66",
+              "candidate_347",
+              "candidate_48",
+              "candidate_334",
+              "candidate_264",
+              "candidate_214",
+              "candidate_384",
+              "candidate_115",
+              "candidate_111",
+              "candidate_304",
+              "candidate_255",
+              "candidate_84",
+              "candidate_392",
+              "candidate_450",
+              "candidate_183",
+              "candidate_17",
+              "candidate_375",
+              "candidate_124",
+              "candidate_323",
+              "candidate_119",
+              "candidate_77",
+              "candidate_451",
+              "candidate_340",
+              "candidate_217",
+              "candidate_197",
+              "candidate_357"
+            ],
+            "total_distance": 3656.634744469901
+          },
+          {
+            "algorithm": "Simulated Annealing + 2-opt",
+            "order": [
+              "candidate_357",
+              "candidate_375",
+              "candidate_17",
+              "candidate_183",
+              "candidate_450",
+              "candidate_392",
+              "candidate_84",
+              "candidate_255",
+              "candidate_304",
+              "candidate_111",
+              "candidate_115",
+              "candidate_384",
+              "candidate_214",
+              "candidate_264",
+              "candidate_334",
+              "candidate_48",
+              "candidate_347",
+              "candidate_66",
+              "candidate_252",
+              "candidate_68",
+              "candidate_83",
+              "candidate_395",
+              "candidate_160",
+              "candidate_325",
+              "candidate_442",
+              "candidate_350",
+              "candidate_449",
+              "candidate_43",
+              "candidate_59",
+              "candidate_25",
+              "candidate_60",
+              "candidate_186",
+              "candidate_372",
+              "candidate_197",
+              "candidate_217",
+              "candidate_340",
+              "candidate_451",
+              "candidate_77",
+              "candidate_119",
+              "candidate_323",
+              "candidate_124",
+              "candidate_357"
+            ],
+            "total_distance": 3656.8551421214
+          },
+          {
+            "algorithm": "Ant Colony Optimization + 2-opt",
+            "order": [
+              "candidate_357",
+              "candidate_325",
+              "candidate_442",
+              "candidate_350",
+              "candidate_449",
+              "candidate_43",
+              "candidate_372",
+              "candidate_197",
+              "candidate_217",
+              "candidate_340",
+              "candidate_451",
+              "candidate_77",
+              "candidate_119",
+              "candidate_323",
+              "candidate_124",
+              "candidate_392",
+              "candidate_84",
+              "candidate_255",
+              "candidate_304",
+              "candidate_115",
+              "candidate_111",
+              "candidate_450",
+              "candidate_183",
+              "candidate_375",
+              "candidate_17",
+              "candidate_384",
+              "candidate_214",
+              "candidate_264",
+              "candidate_334",
+              "candidate_48",
+              "candidate_347",
+              "candidate_66",
+              "candidate_252",
+              "candidate_395",
+              "candidate_160",
+              "candidate_186",
+              "candidate_60",
+              "candidate_25",
+              "candidate_59",
+              "candidate_83",
+              "candidate_68",
+              "candidate_357"
+            ],
+            "total_distance": 3679.1788077383
+          }
+        ],
+        "success": true,
+        "test_case": {
+          "num_nodes": 41,
+          "seed": 193026
+        }
+      },
+      "50": {
+        "best": {
+          "algorithm": "Nearest Neighbor + 2-opt",
+          "order": [
+            "candidate_357",
+            "candidate_143",
+            "candidate_316",
+            "candidate_390",
+            "candidate_155",
+            "candidate_149",
+            "candidate_429",
+            "candidate_135",
+            "candidate_163",
+            "candidate_276",
+            "candidate_374",
+            "candidate_72",
+            "candidate_61",
+            "candidate_451",
+            "candidate_322",
+            "candidate_323",
+            "candidate_409",
+            "candidate_295",
+            "candidate_321",
+            "candidate_376",
+            "candidate_392",
+            "candidate_37",
+            "candidate_249",
+            "candidate_176",
+            "candidate_85",
+            "candidate_22",
+            "candidate_309",
+            "candidate_42",
+            "candidate_230",
+            "candidate_28",
+            "candidate_18",
+            "candidate_349",
+            "candidate_437",
+            "candidate_11",
+            "candidate_402",
+            "candidate_261",
+            "candidate_330",
+            "candidate_194",
+            "candidate_373",
+            "candidate_3",
+            "candidate_193",
+            "candidate_311",
+            "candidate_7",
+            "candidate_292",
+            "candidate_404",
+            "candidate_347",
+            "candidate_66",
+            "candidate_396",
+            "candidate_88",
+            "candidate_183",
+            "candidate_152",
+            "candidate_357"
+          ],
+          "total_distance": 4016.717711324001
+        },
+        "comparison": {
+          "best_algorithm": "aco",
+          "comparison": {
+            "aco": {
+              "algorithm": "aco",
+              "best_run": {
+                "distance": 3990.58,
+                "index": 1,
+                "time": 5.5604
+              },
+              "is_best": true,
+              "max_distance": 4022.22,
+              "mean_distance": 4006.4,
+              "mean_time": 5.5134,
+              "min_distance": 3990.58,
+              "optimality_gap": 0.0,
+              "rank": 1,
+              "sample_count": 2,
+              "stability_score": 0.9961,
+              "std_distance": 15.82,
+              "std_time": 0.0469
+            },
+            "ga": {
+              "algorithm": "ga",
+              "best_run": {
+                "distance": 4412.8,
+                "index": 0,
+                "time": 0.8448
+              },
+              "gap_to_best": 10.14,
+              "max_distance": 4412.8,
+              "mean_distance": 4412.8,
+              "mean_time": 0.8235,
+              "min_distance": 4412.8,
+              "optimality_gap": 0.0,
+              "rank": 4,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0213
+            },
+            "nn": {
+              "algorithm": "nn",
+              "best_run": {
+                "distance": 4016.72,
+                "index": 0,
+                "time": 0.224
+              },
+              "gap_to_best": 0.26,
+              "max_distance": 4016.72,
+              "mean_distance": 4016.72,
+              "mean_time": 0.3098,
+              "min_distance": 4016.72,
+              "optimality_gap": 0.0,
+              "rank": 2,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0857
+            },
+            "sa": {
+              "algorithm": "sa",
+              "best_run": {
+                "distance": 4178.86,
+                "index": 0,
+                "time": 0.2666
+              },
+              "gap_to_best": 4.3,
+              "max_distance": 4178.86,
+              "mean_distance": 4178.86,
+              "mean_time": 0.3056,
+              "min_distance": 4178.86,
+              "optimality_gap": 0.0,
+              "rank": 3,
+              "sample_count": 2,
+              "stability_score": 1.0,
+              "std_distance": 0.0,
+              "std_time": 0.0391
+            }
+          },
+          "ranked_algorithms": [
+            "aco",
+            "nn",
+            "sa",
+            "ga"
+          ]
+        },
+        "num_runs": 2,
+        "routes": [
+          {
+            "algorithm": "Nearest Neighbor + 2-opt",
+            "order": [
+              "candidate_357",
+              "candidate_143",
+              "candidate_316",
+              "candidate_390",
+              "candidate_155",
+              "candidate_149",
+              "candidate_429",
+              "candidate_135",
+              "candidate_163",
+              "candidate_276",
+              "candidate_374",
+              "candidate_72",
+              "candidate_61",
+              "candidate_451",
+              "candidate_322",
+              "candidate_323",
+              "candidate_409",
+              "candidate_295",
+              "candidate_321",
+              "candidate_376",
+              "candidate_392",
+              "candidate_37",
+              "candidate_249",
+              "candidate_176",
+              "candidate_85",
+              "candidate_22",
+              "candidate_309",
+              "candidate_42",
+              "candidate_230",
+              "candidate_28",
+              "candidate_18",
+              "candidate_349",
+              "candidate_437",
+              "candidate_11",
+              "candidate_402",
+              "candidate_261",
+              "candidate_330",
+              "candidate_194",
+              "candidate_373",
+              "candidate_3",
+              "candidate_193",
+              "candidate_311",
+              "candidate_7",
+              "candidate_292",
+              "candidate_404",
+              "candidate_347",
+              "candidate_66",
+              "candidate_396",
+              "candidate_88",
+              "candidate_183",
+              "candidate_152",
+              "candidate_357"
+            ],
+            "total_distance": 4016.717711324001
+          },
+          {
+            "algorithm": "Genetic Algorithm + 2-opt",
+            "order": [
+              "candidate_357",
+              "candidate_152",
+              "candidate_183",
+              "candidate_143",
+              "candidate_155",
+              "candidate_390",
+              "candidate_316",
+              "candidate_376",
+              "candidate_321",
+              "candidate_295",
+              "candidate_409",
+              "candidate_323",
+              "candidate_322",
+              "candidate_451",
+              "candidate_61",
+              "candidate_72",
+              "candidate_374",
+              "candidate_149",
+              "candidate_429",
+              "candidate_276",
+              "candidate_163",
+              "candidate_135",
+              "candidate_404",
+              "candidate_292",
+              "candidate_88",
+              "candidate_396",
+              "candidate_330",
+              "candidate_347",
+              "candidate_66",
+              "candidate_7",
+              "candidate_311",
+              "candidate_193",
+              "candidate_3",
+              "candidate_373",
+              "candidate_194",
+              "candidate_261",
+              "candidate_402",
+              "candidate_11",
+              "candidate_437",
+              "candidate_349",
+              "candidate_18",
+              "candidate_85",
+              "candidate_249",
+              "candidate_37",
+              "candidate_392",
+              "candidate_176",
+              "candidate_22",
+              "candidate_309",
+              "candidate_42",
+              "candidate_230",
+              "candidate_28",
+              "candidate_357"
+            ],
+            "total_distance": 4412.8041685734
+          },
+          {
+            "algorithm": "Simulated Annealing + 2-opt",
+            "order": [
+              "candidate_357",
+              "candidate_143",
+              "candidate_152",
+              "candidate_183",
+              "candidate_88",
+              "candidate_396",
+              "candidate_347",
+              "candidate_66",
+              "candidate_7",
+              "candidate_311",
+              "candidate_193",
+              "candidate_3",
+              "candidate_373",
+              "candidate_194",
+              "candidate_330",
+              "candidate_261",
+              "candidate_402",
+              "candidate_11",
+              "candidate_437",
+              "candidate_349",
+              "candidate_18",
+              "candidate_28",
+              "candidate_230",
+              "candidate_42",
+              "candidate_309",
+              "candidate_22",
+              "candidate_85",
+              "candidate_176",
+              "candidate_249",
+              "candidate_37",
+              "candidate_392",
+              "candidate_376",
+              "candidate_321",
+              "candidate_295",
+              "candidate_409",
+              "candidate_323",
+              "candidate_322",
+              "candidate_451",
+              "candidate_61",
+              "candidate_72",
+              "candidate_374",
+              "candidate_316",
+              "candidate_390",
+              "candidate_155",
+              "candidate_149",
+              "candidate_429",
+              "candidate_276",
+              "candidate_292",
+              "candidate_404",
+              "candidate_163",
+              "candidate_135",
+              "candidate_357"
+            ],
+            "total_distance": 4178.8573680958
+          },
+          {
+            "algorithm": "Ant Colony Optimization + 2-opt",
+            "order": [
+              "candidate_357",
+              "candidate_143",
+              "candidate_152",
+              "candidate_183",
+              "candidate_88",
+              "candidate_396",
+              "candidate_330",
+              "candidate_194",
+              "candidate_373",
+              "candidate_3",
+              "candidate_193",
+              "candidate_311",
+              "candidate_7",
+              "candidate_66",
+              "candidate_347",
+              "candidate_292",
+              "candidate_404",
+              "candidate_135",
+              "candidate_163",
+              "candidate_276",
+              "candidate_429",
+              "candidate_149",
+              "candidate_155",
+              "candidate_390",
+              "candidate_316",
+              "candidate_374",
+              "candidate_72",
+              "candidate_61",
+              "candidate_451",
+              "candidate_322",
+              "candidate_323",
+              "candidate_409",
+              "candidate_295",
+              "candidate_321",
+              "candidate_376",
+              "candidate_392",
+              "candidate_37",
+              "candidate_249",
+              "candidate_176",
+              "candidate_85",
+              "candidate_22",
+              "candidate_309",
+              "candidate_42",
+              "candidate_28",
+              "candidate_18",
+              "candidate_349",
+              "candidate_437",
+              "candidate_11",
+              "candidate_261",
+              "candidate_402",
+              "candidate_230",
+              "candidate_357"
+            ],
+            "total_distance": 4022.223678552399
+          }
+        ],
+        "success": true,
+        "test_case": {
+          "num_nodes": 51,
+          "seed": 807317
+        }
+      }
+    },
+    "success": true,
+    "test_config": {
+      "algorithms": [
+        "nn",
+        "ga",
+        "sa",
+        "aco"
+      ],
+      "node_counts": [
+        20,
+        30,
+        40,
+        50
+      ],
+      "num_runs": 2
+    },
+    "timestamp": "2026-05-13T19:32:33.938247"
+  },
+  "export_time": "2026-05-13T19:32:39.243504"
+}

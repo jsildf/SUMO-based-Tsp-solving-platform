@@ -1,0 +1,111 @@
+================================================================================
+                        TSP Multi-Node Benchmark Report                         
+================================================================================
+
+Test Configuration:
+  Node Counts: [20, 30, 40, 50]
+  Algorithms: ['nn', 'ga', 'sa', 'aco']
+  Iterations per Group: 2
+  Test Time: 2026-05-13T19:32:33.938247
+
+================================================================================
+Algorithm Recommendations (by node range)
+================================================================================
+
+[LARGE_NODES] Node Range: 40+
+  ★ Recommended: aco
+  Reason: Won 1 out of 1 large-scale tests
+
+[MEDIUM_NODES] Node Range: 25-40
+  ★ Recommended: aco
+  Reason: Won 1 out of 2 medium-scale tests
+
+[SMALL_NODES] Node Range: 10-25
+  ★ Recommended: nn
+  Reason: Won 1 out of 1 small-scale tests
+
+================================================================================
+Test Results by Node Count
+================================================================================
+
+--- 20 Nodes ---
+Best Algorithm: nn
+Ranking: nn > sa > aco > ga
+  aco:
+     Distance: 2792.30m (±3.76)
+     Time: 1326.70ms
+     Stability: 99.87%
+  ga:
+     Distance: 2863.15m (±94.77)
+     Time: 185.30ms
+     Stability: 96.69%
+★ nn:
+     Distance: 2763.10m (±0.00)
+     Time: 8.30ms
+     Stability: 100.00%
+  sa:
+     Distance: 2788.53m (±0.00)
+     Time: 47.70ms
+     Stability: 100.00%
+
+--- 30 Nodes ---
+Best Algorithm: aco
+Ranking: aco > nn > sa > ga
+★ aco:
+     Distance: 3058.25m (±70.77)
+     Time: 2180.60ms
+     Stability: 97.69%
+  ga:
+     Distance: 3183.00m (±0.00)
+     Time: 345.80ms
+     Stability: 100.00%
+  nn:
+     Distance: 3092.84m (±0.00)
+     Time: 51.90ms
+     Stability: 100.00%
+  sa:
+     Distance: 3107.79m (±0.00)
+     Time: 81.20ms
+     Stability: 100.00%
+
+--- 40 Nodes ---
+Best Algorithm: nn
+Ranking: nn > ga > sa > aco
+  aco:
+     Distance: 3682.52m (±3.34)
+     Time: 3593.90ms
+     Stability: 99.91%
+  ga:
+     Distance: 3656.63m (±0.00)
+     Time: 456.00ms
+     Stability: 100.00%
+★ nn:
+     Distance: 3590.92m (±0.00)
+     Time: 175.60ms
+     Stability: 100.00%
+  sa:
+     Distance: 3656.86m (±0.00)
+     Time: 198.60ms
+     Stability: 100.00%
+
+--- 50 Nodes ---
+Best Algorithm: aco
+Ranking: aco > nn > sa > ga
+★ aco:
+     Distance: 4006.40m (±15.82)
+     Time: 5513.40ms
+     Stability: 99.61%
+  ga:
+     Distance: 4412.80m (±0.00)
+     Time: 823.50ms
+     Stability: 100.00%
+  nn:
+     Distance: 4016.72m (±0.00)
+     Time: 309.80ms
+     Stability: 100.00%
+  sa:
+     Distance: 4178.86m (±0.00)
+     Time: 305.60ms
+     Stability: 100.00%
+
+================================================================================

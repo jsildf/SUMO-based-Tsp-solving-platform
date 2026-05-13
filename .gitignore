@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Data files (optional, depending on size)
+# data/*.csv
+# data/*.xml
+
+# Benchmark results
+benchmark_results/*.json
+benchmark_results/*.csv
+benchmark_results/*.txt
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# SUMO
+*.sumocfg.bak
+*.rou.xml
+*.trip.xml
+
+# Temporary files
+tmp/
+temp/
+*.tmp
