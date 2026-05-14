@@ -211,14 +211,6 @@ Modify `src/benchmarks/benchmark_api.py` to add new benchmark scenarios or metri
 - Check API rate limits
 - Ensure network connectivity
 
-## License
-
-[Your License Here]
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
 ## Acknowledgments
 
 - SUMO (Simulation of Urban MObility)
